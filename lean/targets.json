@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-005312-C5CD-NormalizedSubsetSumAvoidanceMaximumDoesNotConverge",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "a295240b3560f507fbd0acc6878e298f556ad8558216876f74af0fc0171f60a9",
+      "source": {
+        "revision": "711bf6ff95cdd8d6f628e466162228dc7387f7b3",
+        "path": "README.md",
+        "sha256": "b6d1eb3f29aa027c768cf1d72f497a7d64050c7bf57293435a0a0b194ffac8a6",
+        "authors": [
+          "Paul Erdős",
+          "Ronald L. Graham"
+        ],
+        "locator": "Erdős and Graham, printed p. 59, the final sentence of the paragraph asking for the largest avoiding set. Principia Math, Theorem 1(1), PDF p. 1, specifies nonconvergence below unit scale.",
+        "prior_credit": "Erdős and Graham asked about irregularity. Principia Math formulated and supplied a written proof of nonconvergence below unit scale, using a bounded zero-sum theorem of Noga Alon."
+      },
+      "reading": {
+        "en": {
+          "statement": "For fixed $c>0$ and each positive integer $n$, let $f_c(n)$ be the maximum of $|A|$ over all sets $A\\subseteq\\{1,\\ldots,\\lfloor cn\\rfloor\\}$ such that $\\sum_{a\\in B}a\\ne n$ for every subset $B\\subseteq A$.\n\nFor every such $c$, is it true that the real sequence $f_c(n)/n$ has no limit as $n\\to\\infty$?",
+          "title": "Does the normalized maximum for avoiding a prescribed subset sum fail to converge below unit scale?",
+          "value": "The target gives a limit criterion for the historical question and fixes the range of scaling parameters."
+        },
+        "zh": {
+          "statement": "固定 $c>0$。对每个正整数 $n$，令 $f_c(n)$ 为所有满足下列条件的集合 $A$ 的基数最大值。$A\\subseteq\\{1,\\ldots,\\lfloor cn\\rfloor\\}$，且对每个子集 $B\\subseteq A$ 都有 $\\sum_{a\\in B}a\\ne n$。\n\n对每个这样的 $c$，当 $n\\to\\infty$ 时，实数序列 $f_c(n)/n$ 是否没有极限？",
+          "title": "缩放参数小于一时，避开指定子集和的最大基数归一化后是否不收敛？",
+          "value": "该目标为原书的不规则性问题给出可判定真假的极限命题，并明确缩放参数的范围。"
+        }
+      }
+    }
+  }
 }
